@@ -19,3 +19,7 @@ pnpm run typecheck
 ```
 
 `PORT` и `BASE_PATH` по умолчанию равны `5173` и `/`. Изображения сайта находятся в `public/`.
+
+## Демонстрация на Beget
+
+[Открыть сайт](http://kofeinya.developer-omsk.ru/)
